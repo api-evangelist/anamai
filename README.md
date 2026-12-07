@@ -72,7 +72,7 @@ Anam.ai is a real-time interactive AI avatar platform for building conversationa
 
 Everything profiled for Anam.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/anamai/](https://apis.io/providers/anamai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (12)
 
 - [Anam.ai Avatars API](https://apis.io/apis/anamai/anamai-avatars-api/) — The Avatars API from Anam.ai — 2 operation(s) for avatars.
 - [Anam.ai Engine API](https://apis.io/apis/anamai/anamai-engine-api/) — The Engine API from Anam.ai — 1 operation(s) for engine.
@@ -84,6 +84,8 @@ Everything profiled for Anam.ai is published on APIs.io rather than in this repo
 - [Anam.ai Tools API](https://apis.io/apis/anamai/anamai-tools-api/) — The Tools API from Anam.ai — 2 operation(s) for tools.
 - [Anam.ai Voices API](https://apis.io/apis/anamai/anamai-voices-api/) — The Voices API from Anam.ai — 3 operation(s) for voices.
 - [Anam.ai LL Ms API](https://apis.io/apis/anamai/anamai-llms-api/) — The LLMs API from Anam.ai — 2 operation(s) for llms.
+- [Anam.ai Avatar Videos API](https://apis.io/apis/anamai/anamai-avatar-videos-api/) — The Avatar Videos API from Anam.ai — 4 operation(s) for avatar videos.
+- [Anam.ai Pronunciation Dictionaries API](https://apis.io/apis/anamai/anamai-pronunciation-dictionaries-api/) — The Pronunciation Dictionaries API from Anam.ai — 3 operation(s) for pronunciation dictionaries.
 
 ### Published properties
 
@@ -99,7 +101,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Anamai Agentic Access](https://apis.io/agentic-access/anamai/anamai-agentic-access/)
+- [Anam.ai Agentic Access](https://apis.io/agentic-access/anamai/anamai-agentic-access/)
+
+#### JSON Schema (29)
+
+The data models the API reads and writes.
+
+- [Avatar](https://apis.io/schemas/anamai/anamai-avatar/)
+- [AvatarVideo](https://apis.io/schemas/anamai/anamai-avatar-video/)
+- [Cartesia Sonic-3](https://apis.io/schemas/anamai/anamai-cartesia-sonic3-voice-generation-options/)
+- [ConcurrencyStatus](https://apis.io/schemas/anamai/anamai-concurrency-status/)
+- [CreateAvatarVideoRequest](https://apis.io/schemas/anamai/anamai-create-avatar-video-request/)
+- [CreateMeetingInviteRequest](https://apis.io/schemas/anamai/anamai-create-meeting-invite-request/)
+- [CreateVoiceImportRequest](https://apis.io/schemas/anamai/anamai-create-voice-import-request/)
+- [ElevenLabs V1](https://apis.io/schemas/anamai/anamai-eleven-labs-v1-voice-generation-options/)
+- [ElevenLabs V2](https://apis.io/schemas/anamai/anamai-eleven-labs-v2-voice-generation-options/)
+- [KnowledgeDocument](https://apis.io/schemas/anamai/anamai-knowledge-document/)
+- [KnowledgeGroup](https://apis.io/schemas/anamai/anamai-knowledge-group/)
+- [KnowledgeSearchResult](https://apis.io/schemas/anamai/anamai-knowledge-search-result/)
+- [LLM](https://apis.io/schemas/anamai/anamai-llm/)
+- [MeetingInvite](https://apis.io/schemas/anamai/anamai-meeting-invite/)
+- [Pagination](https://apis.io/schemas/anamai/anamai-pagination/)
+- [Persona](https://apis.io/schemas/anamai/anamai-persona/)
+- [PersonaShareLink](https://apis.io/schemas/anamai/anamai-persona-share-link/)
+- [PersonaSummary](https://apis.io/schemas/anamai/anamai-persona-summary/)
+- [PronunciationDictionary](https://apis.io/schemas/anamai/anamai-pronunciation-dictionary/)
+- [PronunciationDictionarySummary](https://apis.io/schemas/anamai/anamai-pronunciation-dictionary-summary/)
+- [PronunciationEntry](https://apis.io/schemas/anamai/anamai-pronunciation-entry/)
+- [Session](https://apis.io/schemas/anamai/anamai-session/)
+- [SessionAnalyticsTurn](https://apis.io/schemas/anamai/anamai-session-analytics-turn/)
+- [SessionPronunciationDictionary](https://apis.io/schemas/anamai/anamai-session-pronunciation-dictionary/)
+- [SessionToolCallDetail](https://apis.io/schemas/anamai/anamai-session-tool-call-detail/)
+- …and 4 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Anamai Context](https://apis.io/jsonld/anamai/anamai-context/)
 
 #### Collections (20)
 
@@ -126,26 +165,57 @@ Postman and Open Collection request collections.
 - [Anam AI Avatars Tools API](https://apis.io/collections/anamai/postman-anamai-tools-api/)
 - [Anam AI Avatars Voices API](https://apis.io/collections/anamai/postman-anamai-voices-api/)
 
-#### Overlays (1)
+#### Overlays (13)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Anamai Openapi Overlay](https://apis.io/overlays/anamai/anamai-openapi-overlay/)
+- [Anam.ai Avatar Videos Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-avatar-videos-api-phrasing-overlay/)
+- [Anam.ai Avatars Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-avatars-api-phrasing-overlay/)
+- [Anam.ai Engine Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-engine-api-phrasing-overlay/)
+- [Anam.ai Knowledge Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-knowledge-api-phrasing-overlay/)
+- [Anam.ai Llms Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-llms-api-phrasing-overlay/)
+- [Anam.ai Meetings Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-meetings-api-phrasing-overlay/)
+- [Anam.ai Openapi Overlay](https://apis.io/overlays/anamai/anamai-openapi-overlay/)
+- [Anam.ai Personas Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-personas-api-phrasing-overlay/)
+- [Anam.ai Pronunciation Dictionaries Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-pronunciation-dictionaries-api-phrasing-overlay/)
+- [Anam.ai Sessions Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-sessions-api-phrasing-overlay/)
+- [Anam.ai Share Links Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-share-links-api-phrasing-overlay/)
+- [Anam.ai Tools Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-tools-api-phrasing-overlay/)
+- [Anam.ai Voices Api Phrasing Overlay](https://apis.io/overlays/anamai/anamai-voices-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Anam.ai API Rules](https://apis.io/rules/anamai/anamai-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Anamai Authentication](https://apis.io/security/anamai/anamai-authentication/)
-- [Anamai Domain Security](https://apis.io/security/anamai/anamai-domain-security/)
-- [Anamai Trust Center](https://apis.io/security/anamai/anamai-trust-center/)
-- [Anamai Vulnerability Disclosure](https://apis.io/security/anamai/anamai-vulnerability-disclosure/)
+- [Anam.ai Authentication](https://apis.io/security/anamai/anamai-authentication/)
+- [Anam.ai Domain Security](https://apis.io/security/anamai/anamai-domain-security/)
+- [Anam.ai Trust Center](https://apis.io/security/anamai/anamai-trust-center/)
+- [Anam.ai Vulnerability Disclosure](https://apis.io/security/anamai/anamai-vulnerability-disclosure/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Anam.ai Plans Pricing](https://apis.io/plans/anamai/anamai-plans-pricing/)
+- [Anam.ai Price Estimates](https://apis.io/plans/anamai/anamai-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Anamai Rate Limits](https://apis.io/rate-limits/anamai/anamai-rate-limits/)
+- [Anam.ai Rate Limits](https://apis.io/rate-limits/anamai/anamai-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Anam.ai Finops](https://apis.io/finops/anamai/anamai-finops/)
 
 ## Where to find this API
 
